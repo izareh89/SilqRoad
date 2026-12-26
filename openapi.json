@@ -1,0 +1,152 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SilqRoad public catalog",
+    "version": "1.0.0",
+    "description": "Read-only, illustrative price snapshot. No confirmed model availability."
+  },
+  "paths": {
+    "/models.json": {
+      "get": {
+        "operationId": "listModels",
+        "summary": "Read public models and indicative USD prices",
+        "responses": {
+          "200": {
+            "description": "Catalog snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Catalog"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Resource unavailable. The static host may return HTML."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Catalog": {
+        "type": "object",
+        "required": [
+          "snapshotDate",
+          "verifiedAt",
+          "pricing",
+          "availability",
+          "currency",
+          "perTokens",
+          "models"
+        ],
+        "properties": {
+          "snapshotDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "verifiedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "pricing": {
+            "const": "illustrative"
+          },
+          "availability": {
+            "const": "unverified"
+          },
+          "currency": {
+            "const": "USD"
+          },
+          "perTokens": {
+            "const": 1000000
+          },
+          "models": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Model"
+            }
+          }
+        }
+      },
+      "Model": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "provider",
+          "ratio",
+          "silq",
+          "original"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "provider": {
+            "type": "string"
+          },
+          "ratio": {
+            "type": "number"
+          },
+          "silq": {
+            "$ref": "#/components/schemas/Rates"
+          },
+          "original": {
+            "$ref": "#/components/schemas/Rates"
+          }
+        }
+      },
+      "Rates": {
+        "type": "object",
+        "required": [
+          "input",
+          "output",
+          "cacheRead",
+          "cacheWrite"
+        ],
+        "properties": {
+          "input": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "description": "USD per million tokens. Null means unknown."
+          },
+          "output": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "description": "USD per million tokens. Null means unknown."
+          },
+          "cacheRead": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "description": "USD per million tokens. Null means unknown."
+          },
+          "cacheWrite": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "description": "USD per million tokens. Null means unknown."
+          }
+        }
+      }
+    }
+  }
+}

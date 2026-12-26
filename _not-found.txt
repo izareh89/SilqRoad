@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"static/chunks/45-b083cba462191994.js"
+3:"static/chunks/app/page-2a44b3c852ca9da9.js"
+4:I[209,["45","$2","974","$3"],"default"]
+5:"static/chunks/app/layout-befc6f6e3b5bff73.js"
+6:I[4775,["45","$2","177","$5"],"QuickMenu"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+9:I[1206,["45","$2","177","$5"],"PageReveal"]
+d:I[484,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[484,[],"$10"]
+13:"MetadataBoundary"
+14:I[484,[],"$13"]
+16:I[7123,[],"default",1]
+:HL["/_next/static/media/af0b838de8a72bb0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/01573482ca516753.css","style"]
+:HL["/silqroad.svg","image"]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"page text-center","children":[["$","h1",null,{"children":"این صفحه پیدا نشد"}],["$","a",null,{"className":"link","href":"/","children":"بازگشت به خانه"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","_not-found"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/01573482ca516753.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","className":"__variable_9ff919","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#content","children":"پرش به محتوا"}],["$","header",null,{"className":"masthead","children":[["$","a",null,{"href":"/","className":"brand","children":["$","img",null,{"src":"/silqroad.svg","width":"122","height":"28","alt":"سیلک‌رود، خانه"}]}],["$","nav",null,{"className":"main-nav","aria-label":"منوی اصلی","children":[["$","a",null,{"href":"/about.html","children":"درباره"}],["$","a",null,{"href":"/models.html","children":"مدل‌ها و تعرفه‌ها"}],["$","a",null,{"href":"/#faq","children":"پرسش‌های متداول"}],["$","a",null,{"href":"https://github.com/izareh89/SilqRoad/issues","children":"پشتیبانی عمومی"}]]}],["$","div",null,{"className":"flex items-center gap-2","children":[["$","a",null,{"href":"/signup.html","children":[["$","$L4",null,{"ref":"$undefined","icon":{"name":"user-round","size":24,"node":[["circle",{"cx":"12","cy":"8","r":"5","key":"1hypcn"}],["path",{"d":"M20 21a8 8 0 0 0-16 0","key":"rfgkzh"}]],"aliases":["user-2"]},"className":"$undefined","aria-hidden":true,"data-icon":"inline-start"}],"ثبت‌نام و ورود"],"data-slot":"button","className":"inline-flex min-h-11 items-center justify-center gap-2 rounded-md font-normal text-[length:var(--button-size)] disabled:cursor-not-allowed [&_svg]:size-[1.125rem] [&_svg]:shrink-0 border border-button-border bg-orange text-foreground shadow-action hover:bg-peach hover:text-foreground disabled:border-border disabled:bg-disabled disabled:text-muted-foreground disabled:shadow-none px-5 max-[23rem]:gap-1.5 max-[23rem]:px-2.5","ref":null}],["$","$L6",null,{}]]}]]}],["$","main",null,{"id":"content","className":"grow","children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"page text-center","children":[["$","h1",null,{"children":"این صفحه پیدا نشد"}],["$","a",null,{"className":"link","href":"/","children":"بازگشت به خانه"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"wrap site-footer","data-reveal":true,"children":[["$","a",null,{"href":"https://github.com/izareh89/SilqRoad/issues","children":"پشتیبانی عمومی"}],["$","a",null,{"href":"/models.html","children":"مدل‌ها"}],["$","a",null,{"href":"/about.html","children":"درباره"}],["$","a",null,{"href":"/catalog.md","children":"راهنمای داده‌ها"}],["$","a",null,{"href":"/models.json","lang":"en","children":"JSON"}],["$","a",null,{"href":"/openapi.json","lang":"en","children":"OpenAPI"}]]}],["$","$L9",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"CUk-PRYjBlVhgmFHym1wZ"}
+b:C
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+17:I[6869,[],"IconMark"]
+f:null
+15:[["$","link","0",{"rel":"icon","href":"/mark.svg"}],["$","$L17","1",{}]]

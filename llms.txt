@@ -1,0 +1,12 @@
+# SilqRoad
+
+> Persian API catalog. Illustrative rates in USD per million tokens. Availability and prices unverified. No inference or purchasing endpoint is published here.
+
+## Resources
+
+- [About](https://silqroad.io/about.html): cost optimization methods and pilot plans
+
+- [Catalog](https://silqroad.io/models.html): model pages and identifiers
+- [Catalog data](https://silqroad.io/models.json): snapshot, verification status and rates
+- [Reading the data](https://silqroad.io/catalog.md): field semantics
+- [OpenAPI](https://silqroad.io/openapi.json): public read-only operations
