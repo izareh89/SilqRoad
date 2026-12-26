@@ -1,6 +1,6 @@
 :HL["/_next/static/media/af0b838de8a72bb0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/19a1231e3482d22b.css","style"]
+:HL["/_next/static/css/6663342f69a56ec8.css","style"]
 :HL["/silqroad.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"3WbMzqqY0bBUfB4cp_RDd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"bHNMuatoUZq2p1-Y3eH2b","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
