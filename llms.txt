@@ -5,6 +5,7 @@
 ## Resources
 
 - [About](https://silqroad.io/about.html): cost optimization methods and pilot plans
+- [Terms](https://silqroad.io/terms.html): account and trial service terms
 
 - [Catalog](https://silqroad.io/models.html): model pages and identifiers
 - [Catalog data](https://silqroad.io/models.json): snapshot, verification status and rates
